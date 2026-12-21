@@ -15,8 +15,8 @@ app.get("/api/participants", (_req, res) => {
   res.json(participants);
 });
 
-app.get('/health', (_req, res) => {
-  res.status(200).json({status: 'ok' });
+app.get("/health", (_req, res) => {
+  res.status(200).json({ status: "ok" });
 });
 
 app.listen(PORT, () => {
