@@ -13,6 +13,7 @@
     "typecheck": "tsc"
   },
   "dependencies": {
+    "@quitei/shared": "*",
     "express": "^5.3.0"
   }
 }
