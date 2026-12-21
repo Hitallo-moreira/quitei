@@ -1,0 +1,14 @@
+{
+  "name": "quitei",
+  "version": "0.1.0",
+  "description": "Racha a conta, não a amizade: registre os gastos do grupo e acerte tudo com o menor número de Pix possível.",
+  "private": true,
+  "workspaces": [
+    "web",
+    "api",
+    "shared"
+  ],
+  "scripts": {},
+  "author": "Hitallo-Feitosa",
+  "license": "MIT"
+}
