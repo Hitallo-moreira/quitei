@@ -18,11 +18,11 @@
     "typecheck": "npm run typecheck --workspaces --if-present"
   },
   "lint-staged": {
-    "*.{ts,tsx}": [
+    "*.{ts,tsx,js}": [
       "eslint --fix",
       "prettier --write"
     ],
-    "*.{json,md,css,html}": "prettier --write"
+    "*.{json,md,css,html,yml,yaml}": "prettier --write"
   },
   "author": "Hitallo-Feitosa",
   "license": "MIT",
