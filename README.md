@@ -40,12 +40,12 @@ Para cada dívida, o app gera um **código Pix copia-e-cola** com o valor exato,
 
 ## 🛠️ Stack
 
-| Camada | Tecnologias |
-| --- | --- |
-| Front-end | React, TypeScript, Vite |
-| Back-end | Node.js, Express, TypeScript |
-| Banco de dados | PostgreSQL (Neon) |
-| Deploy | Vercel (front) e um serviço a definir (back) |
+| Camada         | Tecnologias                                  |
+| -------------- | -------------------------------------------- |
+| Front-end      | React, TypeScript, Vite                      |
+| Back-end       | Node.js, Express, TypeScript                 |
+| Banco de dados | PostgreSQL (Neon)                            |
+| Deploy         | Vercel (front) e um serviço a definir (back) |
 
 ## 🧠 Destaques técnicos
 

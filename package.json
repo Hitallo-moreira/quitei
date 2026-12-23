@@ -8,10 +8,16 @@
     "api",
     "shared"
   ],
-  "scripts": {},
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w api\" \"npm run dev -w web\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
   "author": "Hitallo-Feitosa",
   "license": "MIT",
   "devDependencies": {
+    "concurrently": "^10.1.0",
+    "prettier": "^3.10.3",
     "typescript": "~6.0.3"
   }
 }
