@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "Racha a conta, não a amizade: registre os gastos do grupo e acerte tudo com o menor número de Pix possível.",
   "private": true,
+  "type": "module",
   "workspaces": [
     "web",
     "api",
@@ -11,13 +12,21 @@
   "scripts": {
     "dev": "concurrently -n api,web -c blue,green \"npm run dev -w api\" \"npm run dev -w web\"",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "lint": "eslint ."
   },
   "author": "Hitallo-Feitosa",
   "license": "MIT",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "concurrently": "^10.1.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.1",
     "prettier": "^3.10.3",
-    "typescript": "~6.0.3"
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.77.0"
   }
 }
