@@ -47,6 +47,54 @@ Para cada dívida, o app gera um **código Pix copia-e-cola** com o valor exato,
 | Banco de dados | PostgreSQL (Neon)                            |
 | Deploy         | Vercel (front) e um serviço a definir (back) |
 
+## 📁 Estrutura de pastas
+
+O projeto é um monorepo com npm workspaces:
+
+```text
+quitei/
+├── api/                  # Back-end: servidor Express
+│   ├── src/server.ts     # Rotas da API
+│   └── .env.example      # Exemplo de variáveis de ambiente
+├── shared/               # Tipos TypeScript usados pela API e pelo front
+│   └── src/index.ts
+├── web/                  # Front-end: React + Vite
+│   ├── src/
+│   └── vite.config.ts    # Inclui o proxy de /api para a API local
+├── eslint.config.js      # Regras de lint de todo o projeto
+├── tsconfig.base.json    # Configuração de TypeScript compartilhada
+└── package.json          # Workspaces e scripts da raiz
+```
+
+## 🚀 Como rodar
+
+**Pré-requisito:** [Node.js](https://nodejs.org) 22.22.1 ou mais recente.
+
+```bash
+# Clone o repositório e entre na pasta
+git clone https://github.com/Hitallo-moreira/quitei.git
+cd quitei
+
+# Instale as dependências de todos os workspaces
+npm install
+
+# Suba a API e o front juntos
+npm run dev
+```
+
+O front abre em `http://localhost:5173` e a API em `http://localhost:3333`.
+
+A API usa a porta 3333 por padrão, então o `.env` é opcional. Para mudar a porta, copie `api/.env.example` para `api/.env` e ajuste também o proxy em `web/vite.config.ts`.
+
+### Scripts
+
+| Comando                | O que faz                                 |
+| ---------------------- | ----------------------------------------- |
+| `npm run dev`          | Sobe a API e o front em modo dev          |
+| `npm run lint`         | Verifica o código com o ESLint            |
+| `npm run format`       | Formata os arquivos com o Prettier        |
+| `npm run format:check` | Confere a formatação sem alterar arquivos |
+
 ## 🧠 Destaques técnicos
 
 ### 1. Algoritmo de simplificação de dívidas
@@ -56,6 +104,13 @@ Em vez de registrar quem deve para quem gasto a gasto, o app calcula o saldo lí
 ### 2. Pix copia-e-cola implementado do zero
 
 O código Pix é gerado sem bibliotecas prontas, seguindo a especificação **BR Code** do Banco Central. Isso envolve montar o payload no formato EMV (campos no padrão ID, tamanho e valor, como chave Pix, valor, nome e cidade do recebedor) e calcular o **CRC16** no final, que garante que o código seja aceito pelos apps dos bancos.
+
+## 👤 Autor
+
+Feito por **Hitallo Moreira Feitosa**.
+
+- GitHub: [@Hitallo-moreira](https://github.com/Hitallo-moreira)
+- Portfólio: [hitallomoreira.vercel.app](https://hitallomoreira.vercel.app/)
 
 ## 📄 Licença
 
