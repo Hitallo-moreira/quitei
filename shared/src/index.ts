@@ -1,4 +1,4 @@
 export interface Participant {
-    id: string;
-    name: string;
+  id: string
+  name: string
 }
